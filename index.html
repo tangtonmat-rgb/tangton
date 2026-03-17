@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แฟ้มสะสมผลงาน | My Portfolio</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* ตั้งค่าพื้นฐานและสี */
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #34495e;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --text-color: #333333;
+            --text-light: #666666;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* ส่วนหัวเว็บไซต์ (Header) */
+        header {
+            text-align: center;
+            padding: 80px 20px;
+            background-color: var(--card-bg);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* ส่วนพื้นที่เนื้อหาหลัก */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 30px;
+        }
+
+        /* ระบบ Grid สำหรับแสดงผลงาน (Portfolio) */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        /* การ์ดแสดงผลงาน */
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-img {
+            width: 100%;
+            height: 200px;
+            background-color: #e9ecef;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden; /* ป้องกันรูปภาพล้นกรอบ */
+        }
+        
+        .card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* ทำให้รูปภาพไม่เบี้ยวและเต็มกรอบพอดี */
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover .card-img img {
+            transform: scale(1.05); /* เอฟเฟกต์ซูมรูปภาพเมื่อเอาเมาส์ชี้ */
+        }
+
+        .card-content {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .card-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: var(--primary-color);
+        }
+
+        .card-desc {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            margin-bottom: 15px;
+            flex-grow: 1;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 8px 16px;
+            background-color: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            transition: background-color 0.3s;
+            text-align: center;
+            align-self: flex-start;
+        }
+
+        .btn:hover {
+            background-color: var(--secondary-color);
+        }
+
+        /* ส่วนติดต่อ (Contact) */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: var(--primary-color);
+            color: white;
+            margin-top: 40px;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+        }
+
+        footer a {
+            color: #3498db;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>[ใส่ชื่อ-นามสกุล ของคุณ]</h1>
+        <p>สวัสดีครับ/ค่ะ! ผมเป็น [ใส่ตำแหน่งหรืออาชีพ] ที่หลงใหลในการสร้างสรรค์ผลงานที่เรียบง่าย ใช้งานได้จริง และตอบโจทย์ผู้ใช้</p>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">ผลงานของฉัน</h2>
+        
+        <div class="portfolio-grid">
+            
+            <div class="card">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1618044733300-9472054094ee?w=800&q=80" alt="เอกสาร Google Docs">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">งานที่ 1 (เอกสาร)</h3>
+                    <p class="card-desc">ผลงานการจัดการและจัดทำเอกสาร เน้นความถูกต้องและการนำเสนอเนื้อหาอย่างเป็นระบบ</p>
+                    <a href="https://docs.google.com/document/d/1N4XhSj1OVCd6iWrUMPDuYKRlg83mncu9/edit?pli=1" target="_blank" class="btn">เปิดดูผลงาน (Google Docs)</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1586281380117-5a60ae2050cc?w=800&q=80" alt="ใบปลิวแนะนำตัวเอง">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">ใบปลิวแนะนำตัวเอง</h3>
+                    <p class="card-desc">ผลงานออกแบบใบปลิวสำหรับการแนะนำตัว นำเสนอข้อมูลพื้นฐานและทักษะอย่างน่าสนใจ</p>
+                    <a href="#" class="btn">ดูรายละเอียด</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=800&q=80" alt="ใบปลิว">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">ใบปลิวทั่วไป</h3>
+                    <p class="card-desc">ผลงานออกแบบใบปลิวสำหรับการสื่อสารหรือโปรโมทกิจกรรม เน้นความสวยงามและอ่านง่าย</p>
+                    <a href="#" class="btn">ดูรายละเอียด</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1543258103-a62bdc069871?w=800&q=80" alt="Christmas Card">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Christmas Card</h3>
+                    <p class="card-desc">การ์ดอวยพรเทศกาลคริสต์มาส ออกแบบโดยใช้สีสันและลวดลายที่เข้ากับบรรยากาศแห่งความสุข</p>
+                    <a href="#" class="btn">ดูรายละเอียด</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1546272989-40c92939c6c2?w=800&q=80" alt="Happy New Year Card">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Happy New Year Card</h3>
+                    <p class="card-desc">การ์ดอวยพรปีใหม่ ดีไซน์สร้างสรรค์เพื่อส่งมอบความปรารถนาดีเริ่มต้นปีใหม่</p>
+                    <a href="#" class="btn">ดูรายละเอียด</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=800&q=80" alt="Magazine Cover">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">นิตยสาร/Magazine</h3>
+                    <p class="card-desc">งานจัดหน้าหรือออกแบบปกนิตยสาร จัดวางองค์ประกอบภาพและตัวอักษรอย่างลงตัว</p>
+                    <a href="#" class="btn">ดูรายละเอียด</a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>สนใจร่วมงานด้วยกัน หรือต้องการสอบถามเพิ่มเติม?</p>
+        <p>อีเมล: <a href="mailto:your.email@example.com">your.email@example.com</a> | โทร: 08X-XXX-XXXX</p>
+        <p style="font-size: 0.8rem; margin-top: 20px; color: #bdc3c7;">© 2026 สร้างสรรค์โดย [ชื่อของคุณ]</p>
+    </footer>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
